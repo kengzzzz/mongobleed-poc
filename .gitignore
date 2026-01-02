@@ -1,0 +1,6 @@
+/target/
+**/*.rs.bk
+leaked.bin
+Cargo.lock
+bun.lock
+node_modules/
